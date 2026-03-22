@@ -1,0 +1,8 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F3F2F8;
+  padding: var(--space-md);
+}

@@ -1,0 +1,78 @@
+.create-room-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.create-room-error {
+  background: #FEF2F2;
+  color: var(--color-error);
+  padding: 10px 14px;
+  border-radius: var(--border-radius);
+  font-size: 13px;
+  border: 1px solid #FECACA;
+}
+
+.create-room-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--color-text);
+}
+
+.create-room-field input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-size: 14px;
+  color: var(--color-text);
+  transition: border-color 0.2s;
+}
+
+.create-room-field input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.create-room-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.create-room-cancel {
+  padding: 10px 20px;
+  background: none;
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.create-room-cancel:hover {
+  background: var(--color-bg-secondary);
+}
+
+.create-room-submit {
+  padding: 10px 24px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--border-radius);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.create-room-submit:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.create-room-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

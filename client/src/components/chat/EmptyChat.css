@@ -1,0 +1,30 @@
+.empty-chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  color: var(--color-text-muted);
+  height: 100vh;
+  background-color: #EEEAF6;
+  background-image: url('/svgs/chat_background.svg');
+  background-repeat: repeat;
+  background-size: auto;
+}
+
+.empty-chat-icon {
+  color: var(--color-primary);
+  opacity: 0.25;
+}
+
+.empty-chat-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.empty-chat-text {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}

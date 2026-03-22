@@ -1,0 +1,44 @@
+:root {
+  --color-primary: #4f46e5;
+  --color-primary-hover: #4338ca;
+  --color-primary-light: #F0EEFF;
+  --color-bg: #FFFFFF;
+  --color-bg-secondary: #F3F4F6;
+  --color-sidebar-bg: #FFFFFF;
+  --color-text: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-sent-bubble: #4f46e5;
+  --color-sent-text: #FFFFFF;
+  --color-received-bubble: #FFFFFF;
+  --color-received-text: #374151;
+  --color-error: #EF4444;
+  --color-success: #22C55E;
+  --color-chat-bg: #EEEAF6;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --sidebar-width: 460px;
+  --header-height: 68px;
+  --input-height: 64px;
+  --border-radius: 8px;
+  --border-radius-lg: 16px;
+  --avatar-size: 50px;
+
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-xs: 0.6875rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-base: 0.9rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.375rem;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-bubble: 0 1px 4px rgba(0, 0, 0, 0.06);
+}

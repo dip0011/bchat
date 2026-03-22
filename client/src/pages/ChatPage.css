@@ -1,0 +1,31 @@
+.chat-page {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.chat-page-main {
+  flex: 1;
+  display: flex;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .chat-page .sidebar {
+    width: 100%;
+  }
+
+  .chat-page .chat-page-main {
+    display: none;
+  }
+
+  .chat-page--room-active .sidebar {
+    display: none;
+  }
+
+  .chat-page--room-active .chat-page-main {
+    display: flex;
+    width: 100%;
+  }
+}

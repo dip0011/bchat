@@ -1,0 +1,135 @@
+.room-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 24px;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.room-item:hover {
+  background: #F9F8FE;
+}
+
+.room-item--active {
+  background: #EFEDFB;
+  border-left-color: var(--color-primary);
+}
+
+.room-item--active:hover {
+  background: #EFEDFB;
+}
+
+.room-item-avatar {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  min-width: var(--avatar-size);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.room-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.room-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.room-item-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.room-item-time {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  margin-left: var(--space-sm);
+}
+
+.room-item-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.room-item-preview {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+.room-item-members {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin-left: var(--space-sm);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .room-item {
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .room-item-avatar {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    font-size: 16px;
+  }
+
+  .room-item-name {
+    font-size: 14px;
+  }
+
+  .room-item-preview {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .room-item {
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .room-item-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    font-size: 16px;
+  }
+
+  .room-item-name {
+    font-size: 14px;
+  }
+
+  .room-item-preview {
+    font-size: 12px;
+  }
+}
